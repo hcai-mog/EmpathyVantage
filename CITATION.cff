@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use or adapt EmpathyVantage, please cite the paper below."
+title: "EmpathyVantage"
+type: software
+url: "https://rezamogavi.com/"
+license: MIT
+authors: &authors
+  - family-names: "Mogavi"
+    given-names: "Reza H."
+    email: "reza.mogavi@utoronto.ca"
+    affiliation: "University of Toronto"
+  - family-names: "Tanberg"
+    given-names: "Pelin"
+    affiliation: "University of Toronto"
+  - family-names: "Zohar"
+    given-names: "Emily"
+    affiliation: "University of Toronto"
+  - family-names: "Anderson"
+    given-names: "Leif D."
+    affiliation: "University of Toronto"
+  - family-names: "Inzlicht"
+    given-names: "Michael"
+    affiliation: "University of Toronto"
+preferred-citation:
+  type: conference-paper
+  title: "Helping Clinicians Empathize or Empathizing for Them? Testing Clinician-AI Divisions of Labour in Patient Message Replies"
+  authors: *authors
+  year: 2027
+  collection-title: "Proceedings of the ACM CHI Conference on Human Factors in Computing Systems (CHI '27)"
+  conference:
+    name: "CHI '27"
+  publisher:
+    name: "ACM"
+    city: "New York"
+    region: "NY"
+    country: "US"
