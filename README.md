@@ -58,6 +58,7 @@ These codes only prevent accidental use. Anyone can read them in the page source
 |---|---|
 | `empathyvantage-local-annotated.html` | The whole app in one file, with explanatory comments |
 | `tutorials/` | Four narrated and captioned tutorial videos |
+| [`surveys.md`](surveys.md) | Survey questions for both studies and the disclosure labels |
 | `slides/` | Overview slides of the CHI 2027 paper (PDF) |
 | `README.md` | This guide |
 | `CITATION.cff` | Citation details, read by GitHub |
@@ -65,14 +66,14 @@ These codes only prevent accidental use. Anyone can read them in the page source
 
 To read the code, start with the guide at the top of the HTML file. It lists where to find the vignettes, the AI prompts, the triangle control and the export format, and it matches the terms in the paper to the names in the code.
 
-The survey questions, full prompts, design history and additional analyses are in the paper's supplementary materials. Clinicians' replies and other participant-level data are not included, because the approved ethics protocol does not allow their public release. The supplementary materials (Section S7) explain how researchers can request access.
+The full prompts, design history and additional analyses are in the paper's supplementary materials. Clinicians' replies and other participant-level data are not included, because the approved ethics protocol does not allow their public release. The supplementary materials (Section S7) explain how researchers can request access.
 
 ## How this version differs from the study
 
 Participants used either a local version or a hosted version of the app. This release is based on the local version. The prompts, AI settings, vignettes and writing tasks are unchanged. The differences are:
 
 - The app is titled EmpathyVantage. It was titled "Clinical Patient Messaging System".
-- The surveys are not included. Their buttons point to the supplementary materials.
+- The surveys themselves are not part of the app. Their buttons point to [`surveys.md`](surveys.md), which lists the questions.
 - The tutorial videos were made again for this release (see the table below).
 - The code that opens the researcher settings and the reset button is `RESET-CODE`. It replaces the code used in the study. If you run your own study, choose a new one (search for `ACCESS_CODE` in the HTML file).
 - Notes for readers, a credit to the paper and code comments were added.
@@ -141,7 +142,7 @@ The DOI will be added when it is available.
 Copyright (c) 2026 Reza H. Mogavi, Pelin Tanberg, Emily Zohar, Leif D. Anderson, and Michael Inzlicht.
 
 - **Code:** [MIT License](LICENSE). You may use, change and share it, including commercially, as long as you keep the copyright and license notice.
-- **Patient vignettes, tutorial videos and this README:** [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may share and adapt them, including commercially, as long as you give credit, link to the license and say what you changed.
+- **Patient vignettes, survey questions, tutorial videos and this README:** [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may share and adapt them, including commercially, as long as you give credit, link to the license and say what you changed.
 
 The two sign-in illustrations (the clinician and the key) were generated with ChatGPT. We claim no copyright in them, and you may reuse them.
 

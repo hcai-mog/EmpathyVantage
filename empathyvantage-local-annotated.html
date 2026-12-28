@@ -15,7 +15,7 @@ This single file is the web app used by clinicians in Study 1 of:
 If you use or adapt this app, please cite the paper above.
 
 You may use, change and share this code under the MIT License. The patient
-vignettes and tutorial videos are shared under CC BY 4.0. See the files
+vignettes, survey questions and tutorial videos are shared under CC BY 4.0. See the files
 README.md and LICENSE.
 
 A clinician reads a message from a hypothetical patient and writes a reply.
@@ -102,8 +102,8 @@ EmpathyVantage is a research probe. It is not intended for clinical use.
 6. HOW THIS COPY RELATES TO THE STUDY
    Participants could use a local version or a hosted version (Vercel). This
    file is based on the local version. In this copy:
-   - The surveys are not included. Their buttons point to the survey items in
-     the paper's supplementary materials (Section S1.3).
+   - The surveys are not part of the app. Their buttons point to the list of
+     questions in the file surveys.md.
    - The tutorial videos were made again for this version. They are not the
      recordings participants watched (0:40 for A, 2:29 for B, 1:07 for C and
      4:12 for D). They open from the folder "tutorials", which must be kept
@@ -2570,10 +2570,11 @@ function SurveyNotice({ onClose }) {
     <div className="scrim" onClick={onClose} style={{ zIndex: 300 }}>
       <Dialog maxWidth={440} onClose={onClose}>
         <div className="eyebrow">Surveys</div>
-        <h2 className="h2" style={{ marginTop: 8 }}>See the supplementary materials</h2>
+        <h2 className="h2" style={{ marginTop: 8 }}>See the survey questions</h2>
         <p className="body" style={{ marginTop: 12 }}>
-          The survey is not part of this public version. All survey questions are listed in the
-          supplementary materials of our CHI 2027 paper (Section S1.3, Table S2).
+          The survey is not part of this public version. The questions are listed
+          in <a href="https://github.com/hcai-mog/EmpathyVantage/blob/main/surveys.md" target="_blank" rel="noopener noreferrer" style={{ textDecoration: 'underline' }}>surveys.md on GitHub</a> and
+          in the supplementary materials of our CHI 2027 paper.
         </p>
         <div className="row" style={{ justifyContent: 'flex-end', marginTop: 20 }}>
           <button className="btn primary" onClick={onClose}>Close</button>
