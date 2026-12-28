@@ -50,7 +50,7 @@ The app can be used with a keyboard alone. Use Tab to move, Enter or Space to op
 | `RESET-CODE` | **Vignette settings** in the top bar | Opens the researcher settings: participant ID, condition order and vignette order |
 | `RESET-CODE` | **Reset** in the top bar | Permanently erases the email, API key and all replies in that browser |
 
-`RESET-CODE` is a placeholder, not the code used in the study. These codes only prevent accidental use. Anyone can read them in the page source, so they are not a security measure.
+These codes only prevent accidental use. Anyone can read them in the page source, so they are not a security measure.
 
 ## What is in this repository
 
@@ -74,7 +74,7 @@ Participants used either a local version or a hosted version of the app. This re
 - The app is titled EmpathyVantage. It was titled "Clinical Patient Messaging System".
 - The surveys are not included. Their buttons point to the supplementary materials.
 - The tutorial videos were made again for this release (see the table below).
-- The researcher code is a placeholder.
+- The code that opens the researcher settings and the reset button is `RESET-CODE`. It replaces the code used in the study. If you run your own study, choose a new one (search for `ACCESS_CODE` in the HTML file).
 - Notes for readers, a credit to the paper and code comments were added.
 - One unclosed code comment that stopped the page from loading was fixed.
 - Accessibility was improved: keyboard use, labels for screen readers, text contrast, reduced motion and narrow screens.
