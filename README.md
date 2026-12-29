@@ -67,6 +67,7 @@ These codes only prevent accidental use. Anyone can read them in the page source
 | [`surveys.md`](surveys.md) | Survey questions for both studies and the disclosure labels |
 | [`analysis/`](analysis/) | Analysis notebooks for both studies with saved output, summary results and figures |
 | `slides/` | Overview slides of the CHI 2027 paper (PDF) |
+| [`supplementary-materials.pdf`](supplementary-materials.pdf) | Supplementary materials of the CHI 2027 paper |
 | `README.md` | This guide |
 | `index.html` | Start page for the online version; it opens the app |
 | `CITATION.cff` | Citation details, read by GitHub |
