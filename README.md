@@ -18,19 +18,25 @@ This gives the four conditions in the study:
 
 > **EmpathyVantage is a research probe. Do not use it for real patient care, and do not enter real patient information.**
 
+**[Try it online](https://hcai-mog.github.io/EmpathyVantage/)**: no download or API key needed. When asked for an API key, type `lumos`.
+
 **New here?** The [slides](slides/empathyvantage-chi2027-slides.pdf) give a short overview of the study and its main results.
 
 ## Try it in five steps
 
 You do not need to install anything or have an API key.
 
-1. Download this repository (**Code**, then **Download ZIP**) and unzip it.
-2. Open `empathyvantage-local-annotated.html` in a desktop browser. You need to be online, because the page loads React, Babel and its fonts from public servers.
-3. Enter a made-up email address, such as `name@example.com`.
-4. When asked for an OpenAI API key, type `lumos`. This starts test mode.
-5. Tick the box, select **Begin study**, and open card A. Cards B, C and D unlock after you submit A.
+1. Open the [online version](https://hcai-mog.github.io/EmpathyVantage/) in a desktop browser.
+2. Enter a made-up email address, such as `name@example.com`.
+3. When asked for an OpenAI API key, type `lumos`. This starts test mode.
+4. Tick the box and select **Begin study**.
+5. Open card A. Cards B, C and D unlock after you submit A.
 
 In test mode no AI is called. The cards and rewrites are labelled placeholders, and a **Test mode** label appears in the top bar.
+
+To run it on your own computer instead, download this repository (**Code**, then **Download ZIP**), unzip it, and open `empathyvantage-local-annotated.html`. You still need to be online, because the page loads React, Babel and its fonts from public servers.
+
+In test mode, what you type stays in your own browser. If you use an OpenAI key, the text needed for the cards and rewrites is also sent to OpenAI. We do not receive it in either case.
 
 ### See real AI output
 
@@ -62,6 +68,7 @@ These codes only prevent accidental use. Anyone can read them in the page source
 | [`analysis/`](analysis/) | Analysis notebooks for both studies with saved output, summary results and figures |
 | `slides/` | Overview slides of the CHI 2027 paper (PDF) |
 | `README.md` | This guide |
+| `index.html` | Start page for the online version; it opens the app |
 | `CITATION.cff` | Citation details, read by GitHub |
 | `LICENSE` | License for the app and analysis code |
 
