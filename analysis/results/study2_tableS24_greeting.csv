@@ -1,0 +1,61 @@
+outcome,test,fit,estimate
+empathy,B-A,all 96,1.4798327976815129
+empathy,C-A,all 96,1.4422279359659411
+empathy,D-A,all 96,1.8634356760622293
+empathy,C-B,all 96,-0.03760486171557176
+empathy,D-B,all 96,0.3836028783807164
+empathy,D-C,all 96,0.42120774009628814
+empathy,main effect,all 96,-0.12839682461089263
+empathy,DiD B-C,all 96,-0.1716034810878293
+empathy,DiD D-C,all 96,-0.6064046925622915
+empathy,DiD C-A,all 96,-0.37153325994395114
+empathy,B-A,without two,1.569224455847925
+empathy,C-A,without two,1.4421994917900616
+empathy,D-A,without two,1.8726271950639655
+empathy,C-B,without two,-0.12702496405786334
+empathy,D-B,without two,0.30340273921604055
+empathy,D-C,without two,0.4304277032739039
+empathy,main effect,without two,-0.1394953101089289
+empathy,DiD B-C,without two,-0.2035073264070606
+empathy,DiD D-C,without two,-0.6176059268864078
+empathy,DiD C-A,without two,-0.3714459010381228
+authenticity,B-A,all 96,0.9711696421730114
+authenticity,C-A,all 96,0.9191568857971761
+authenticity,D-A,all 96,1.18314103098169
+authenticity,C-B,all 96,-0.052012756375835245
+authenticity,D-B,all 96,0.21197138880867872
+authenticity,D-C,all 96,0.26398414518451396
+authenticity,main effect,all 96,-0.2870158108816385
+authenticity,DiD B-C,all 96,-0.3461512033202867
+authenticity,DiD D-C,all 96,-0.785106815095876
+authenticity,DiD C-A,all 96,-0.620263968909339
+authenticity,B-A,without two,1.0079620219638032
+authenticity,C-A,without two,0.9190400494358117
+authenticity,D-A,without two,1.1748731460634003
+authenticity,C-B,without two,-0.0889219725279915
+authenticity,D-B,without two,0.16691112409959707
+authenticity,D-C,without two,0.2558330966275886
+authenticity,main effect,without two,-0.2900701988297969
+authenticity,DiD B-C,without two,-0.3598480111751945
+authenticity,DiD D-C,without two,-0.7845202369015221
+authenticity,DiD C-A,without two,-0.6199381350822408
+effort,B-A,all 96,1.2998488087931372
+effort,C-A,all 96,1.3229740934055192
+effort,D-A,all 96,1.671453248783222
+effort,C-B,all 96,0.023125284612381947
+effort,D-B,all 96,0.37160443999008486
+effort,D-C,all 96,0.3484791553777029
+effort,main effect,all 96,-0.18653387471845062
+effort,DiD B-C,all 96,-0.21733231713155376
+effort,DiD D-C,all 96,-0.5703189538552822
+effort,DiD C-A,all 96,-0.525990112106836
+effort,B-A,without two,1.3783564678587714
+effort,C-A,without two,1.3229803930338324
+effort,D-A,without two,1.6682288895026351
+effort,C-B,without two,-0.055376074824939
+effort,D-B,without two,0.28987242164386373
+effort,D-C,without two,0.34524849646880273
+effort,main effect,without two,-0.19241728544485204
+effort,DiD B-C,without two,-0.2299174677826148
+effort,DiD D-C,without two,-0.5802189335526853
+effort,DiD C-A,without two,-0.5259479878426543

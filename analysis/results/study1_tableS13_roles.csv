@@ -1,0 +1,49 @@
+composite,role,n,condition,M,SD
+Authenticity,Nurse Practitioner (NP),4,A,5.625,0.47871355387816905
+Authenticity,Nurse Practitioner (NP),4,B,5.125,0.6291528696058958
+Authenticity,Nurse Practitioner (NP),4,C,5.875,0.6291528696058958
+Authenticity,Nurse Practitioner (NP),4,D,6.0,1.1547005383792515
+Authenticity,Physician (MD/DO),5,A,5.4,0.4183300132670378
+Authenticity,Physician (MD/DO),5,B,6.0,0.0
+Authenticity,Physician (MD/DO),5,C,5.2,0.570087712549569
+Authenticity,Physician (MD/DO),5,D,6.0,0.0
+Authenticity,Physician Assistant (PA),7,A,5.285714285714286,0.8091735937126872
+Authenticity,Physician Assistant (PA),7,B,5.357142857142857,0.8521681032463467
+Authenticity,Physician Assistant (PA),7,C,6.0,0.5
+Authenticity,Physician Assistant (PA),7,D,6.071428571428571,1.0578504710249075
+Authenticity,Registered Nurse (RN),8,A,5.625,0.7905694150420949
+Authenticity,Registered Nurse (RN),8,B,5.0,1.0690449676496976
+Authenticity,Registered Nurse (RN),8,C,6.0,0.8864052604279183
+Authenticity,Registered Nurse (RN),8,D,5.875,0.3535533905932738
+Felt empathy support,Nurse Practitioner (NP),4,A,5.083333333333334,0.6309898162000303
+Felt empathy support,Nurse Practitioner (NP),4,B,5.25,0.6309898162000307
+Felt empathy support,Nurse Practitioner (NP),4,C,5.666666666666667,0.4714045207910317
+Felt empathy support,Nurse Practitioner (NP),4,D,6.166666666666667,0.5773502691896257
+Felt empathy support,Physician (MD/DO),5,A,3.6666666666666665,0.23570226039551578
+Felt empathy support,Physician (MD/DO),5,B,5.133333333333333,0.6055300708194984
+Felt empathy support,Physician (MD/DO),5,C,5.866666666666666,0.6912147117775904
+Felt empathy support,Physician (MD/DO),5,D,6.333333333333333,0.23570226039551595
+Felt empathy support,Physician Assistant (PA),7,A,4.380952380952381,1.0440053112638317
+Felt empathy support,Physician Assistant (PA),7,B,5.619047619047619,0.44839513942303283
+Felt empathy support,Physician Assistant (PA),7,C,5.714285714285714,0.4879500364742666
+Felt empathy support,Physician Assistant (PA),7,D,6.047619047619048,0.5245305283129621
+Felt empathy support,Registered Nurse (RN),8,A,4.25,0.6362090102803518
+Felt empathy support,Registered Nurse (RN),8,B,5.083333333333333,0.938590635448906
+Felt empathy support,Registered Nurse (RN),8,C,5.708333333333333,0.6531365106831047
+Felt empathy support,Registered Nurse (RN),8,D,5.916666666666666,0.8683134537528794
+Clinician workload,Nurse Practitioner (NP),4,A,4.25,0.7905694150420949
+Clinician workload,Nurse Practitioner (NP),4,B,4.8125,0.5153882032022076
+Clinician workload,Nurse Practitioner (NP),4,C,4.375,0.8539125638299665
+Clinician workload,Nurse Practitioner (NP),4,D,4.75,0.9574271077563381
+Clinician workload,Physician (MD/DO),5,A,4.2,0.4107919181288746
+Clinician workload,Physician (MD/DO),5,B,5.0,0.7288689868556626
+Clinician workload,Physician (MD/DO),5,C,4.35,0.8767838958375092
+Clinician workload,Physician (MD/DO),5,D,5.05,0.758287544405155
+Clinician workload,Physician Assistant (PA),7,A,3.9285714285714284,0.7175520555199828
+Clinician workload,Physician Assistant (PA),7,B,4.392857142857143,1.1167022027039302
+Clinician workload,Physician Assistant (PA),7,C,4.178571428571429,0.6074928962939559
+Clinician workload,Physician Assistant (PA),7,D,4.892857142857143,0.5175491695067657
+Clinician workload,Registered Nurse (RN),8,A,3.78125,0.4317220501334494
+Clinician workload,Registered Nurse (RN),8,B,5.4375,0.7165143802763885
+Clinician workload,Registered Nurse (RN),8,C,4.28125,0.8705242673240075
+Clinician workload,Registered Nurse (RN),8,D,5.09375,0.9537285852304702

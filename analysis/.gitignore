@@ -1,0 +1,14 @@
+# Keeps participant-level data out of the repository
+data/*
+!data/README.md
+condition_*_clean.csv
+participant_metadata.csv
+participants.csv
+trials.csv
+replies.csv
+Iterations.csv
+
+# Clutter
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store

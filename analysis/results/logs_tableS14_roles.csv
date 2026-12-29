@@ -1,0 +1,41 @@
+measure,role,n,condition,M,SD
+Reply length (words),Nurse Practitioner (NP),4,A,57.0,20.51016008388688
+Reply length (words),Nurse Practitioner (NP),4,B,134.75,13.149778198382917
+Reply length (words),Nurse Practitioner (NP),4,C,101.25,55.918839997505906
+Reply length (words),Nurse Practitioner (NP),4,D,115.5,32.08841951026362
+Reply length (words),Physician (MD/DO),5,A,66.0,25.248762345905195
+Reply length (words),Physician (MD/DO),5,B,104.6,47.273671319244926
+Reply length (words),Physician (MD/DO),5,C,120.2,54.67814920057189
+Reply length (words),Physician (MD/DO),5,D,128.4,17.994443586840912
+Reply length (words),Physician Assistant (PA),7,A,56.57142857142857,15.618975028867322
+Reply length (words),Physician Assistant (PA),7,B,102.42857142857143,50.31519698479821
+Reply length (words),Physician Assistant (PA),7,C,99.85714285714286,23.78675101415752
+Reply length (words),Physician Assistant (PA),7,D,100.85714285714286,34.65750794767069
+Reply length (words),Registered Nurse (RN),8,A,54.125,6.468329437674439
+Reply length (words),Registered Nurse (RN),8,B,101.75,41.568360220588104
+Reply length (words),Registered Nurse (RN),8,C,108.5,24.489064614931408
+Reply length (words),Registered Nurse (RN),8,D,103.0,38.84401038586442
+Rewrite invocations,Nurse Practitioner (NP),4,B,3.0,2.160246899469287
+Rewrite invocations,Nurse Practitioner (NP),4,D,1.75,0.9574271077563381
+Rewrite invocations,Physician (MD/DO),5,B,5.4,2.4083189157584592
+Rewrite invocations,Physician (MD/DO),5,D,5.2,2.6832815729997477
+Rewrite invocations,Physician Assistant (PA),7,B,3.142857142857143,2.1157009420498154
+Rewrite invocations,Physician Assistant (PA),7,D,2.4285714285714284,1.1338934190276817
+Rewrite invocations,Registered Nurse (RN),8,B,4.625,3.0676887530703447
+Rewrite invocations,Registered Nurse (RN),8,D,3.125,1.9594095320493148
+Blind perceived empathy,Nurse Practitioner (NP),4,A,3.52777777777775,0.9594917522360188
+Blind perceived empathy,Nurse Practitioner (NP),4,B,6.088095238095,0.3530559815057092
+Blind perceived empathy,Nurse Practitioner (NP),4,C,4.3829365079365,1.276970315708745
+Blind perceived empathy,Nurse Practitioner (NP),4,D,5.491836734694,0.694539500181511
+Blind perceived empathy,Physician (MD/DO),5,A,3.4142857142858007,0.7426816031911821
+Blind perceived empathy,Physician (MD/DO),5,B,4.7096598639454,1.6840327048295651
+Blind perceived empathy,Physician (MD/DO),5,C,4.692698412698201,1.5060441760507286
+Blind perceived empathy,Physician (MD/DO),5,D,5.485759637188201,0.8253809148500358
+Blind perceived empathy,Physician Assistant (PA),7,A,3.0409135082604286,1.036136190299665
+Blind perceived empathy,Physician Assistant (PA),7,B,4.214050122213286,1.5196267398659207
+Blind perceived empathy,Physician Assistant (PA),7,C,4.817969049091571,1.0087564512222598
+Blind perceived empathy,Physician Assistant (PA),7,D,5.013775510204,1.3350402967596982
+Blind perceived empathy,Registered Nurse (RN),8,A,3.18356782106775,0.5286120193424202
+Blind perceived empathy,Registered Nurse (RN),8,B,4.5907242063492495,0.9899873726912275
+Blind perceived empathy,Registered Nurse (RN),8,C,4.785062358276624,0.7274908093901722
+Blind perceived empathy,Registered Nurse (RN),8,D,4.884081890332,0.7903977755848116

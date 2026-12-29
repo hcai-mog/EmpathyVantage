@@ -1,0 +1,13 @@
+outcome,condition,M,SD,CI_lo,CI_hi
+Authenticity,A,5.48,0.67,5.2,5.76
+Authenticity,B,5.33,0.86,4.97,5.69
+Authenticity,C,5.81,0.72,5.51,6.12
+Authenticity,D,5.98,0.71,5.68,6.28
+Felt empathy support,A,4.31,0.82,3.96,4.65
+Felt empathy support,B,5.28,0.7,4.98,5.57
+Felt empathy support,C,5.74,0.56,5.5,5.97
+Felt empathy support,D,6.08,0.62,5.82,6.34
+Clinician workload,A,3.99,0.58,3.74,4.24
+Clinician workload,B,4.94,0.89,4.56,5.31
+Clinician workload,C,4.28,0.75,3.96,4.6
+Clinician workload,D,4.97,0.76,4.65,5.29
